@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.10.35013.160
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CairoSteps Api", "CairoSteps Api\CairoSteps Api.csproj", "{879828C6-90E4-4625-B4D9-65D411D463CA}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{879828C6-90E4-4625-B4D9-65D411D463CA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{879828C6-90E4-4625-B4D9-65D411D463CA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{879828C6-90E4-4625-B4D9-65D411D463CA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{879828C6-90E4-4625-B4D9-65D411D463CA}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {69DC963A-7E4A-4DFB-8944-E4FB2A20AAF2}
+	EndGlobalSection
+EndGlobal
