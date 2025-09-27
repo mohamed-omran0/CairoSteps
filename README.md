@@ -1,4 +1,4 @@
-# CairoSteps API  
+# 🏙️ CairoSteps API  
 
 CairoSteps API is a **learning project** built with **.NET 8** to demonstrate how to design and implement a production-ready **RESTful API**.  
 
@@ -11,7 +11,7 @@ The main purpose is to apply **Clean Architecture principles**, **best practices
 
 ---
 
-## Features  
+## 🚀 Features  
 
 - ✅ **Entity Framework Core** with **Code First** approach & migrations.  
 - ✅ **Repository Pattern** for clean separation of data access logic.  
@@ -30,7 +30,7 @@ The main purpose is to apply **Clean Architecture principles**, **best practices
 
 ---
 
-## Tech Stack  
+## 🛠️ Tech Stack  
 
 - [ASP.NET Core 8](https://learn.microsoft.com/en-us/aspnet/core)  
 - [Entity Framework Core](https://learn.microsoft.com/en-us/ef/core)  
@@ -41,3 +41,48 @@ The main purpose is to apply **Clean Architecture principles**, **best practices
 - [Swagger](https://swagger.io/)  
 - [Postman](https://www.postman.com/)  
 
+---
+
+## 📂 Domain Models  
+
+### 👤 ApplicationUser  
+Represents an application user extending the built-in **ASP.NET IdentityUser**, with additional properties for customization.  
+- **Id**: Unique identifier for the user.  
+- **UserName**: Login username.  
+- **Email**: User’s email address.  
+- **PasswordHash**: Encrypted password.  
+- **Roles**: Collection of roles assigned to the user (Admin, User, etc.).  
+- **Name**: Additional property representing the full name of the user.  
+
+---
+
+### 🌍 Region  
+Represents a **geographical region** within Cairo.  
+- **Id**: Unique identifier of the region.  
+- **Name**: Name of the region (e.g., Nasr City, Maadi).  
+- **Description**: General details about the region.  
+- **CreatedTime**: Record creation timestamp.  
+- **UpdatedTime**: Record update timestamp.  
+- **Streets**: Collection of streets that belong to this region.  
+
+---
+
+### 🛣️ Street  
+Represents a **street** belonging to a specific region.  
+- **Id**: Unique identifier of the street.  
+- **Name**: Name of the street.  
+- **DifficultyLevel**: Walking difficulty on this street (Easy, Medium, Hard).  
+- **CreatedTime**: Record creation timestamp.  
+- **UpdatedTime**: Record update timestamp.  
+- **RegionId**: Foreign key linking the street to its region.  
+- **Region**: Navigation property to the related region.  
+
+---
+
+## 📖 Purpose  
+
+The purpose of this project is to provide a **realistic API development experience** by:  
+- Building a structured and maintainable RESTful API.  
+- Applying **authentication & authorization**.  
+- Showcasing how to handle **domain models and their relationships**.  
+- Practicing with **real-world design patterns** and techniques.  
